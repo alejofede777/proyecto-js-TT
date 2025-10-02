@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <title>Tienda Embark</title>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <p class="header_logo">
+      <a href="./index.html">Tienda Embark</a>
+    </p>
+    <nav class="header__nav">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./pages/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- Bienvenida -->
+    <h1 class="titulo-home">Bienvenidos a la tienda de celulares</h1>
+    <p class="parrafo-home">
+      Bienvenidos a Tienda Embark, tu lugar online para encontrar los mejores celulares del mercado. 
+  Aquí vas a poder explorar nuestros productos, leer reseñas de clientes satisfechos y 
+  ponerte en contacto con nosotros de manera rápida y sencilla.
+    </p>
+    
+    <!-- Productos con Flexbox -->
+    <section class="productos-home">
+      <h2>Algunos de nuestros productos</h2>
+      <div class="contenedor-tarjetas">
+        <article class="tarjeta-producto">
+          <img src="./img/sansum.jpeg" alt="Samsung S25 Ultra">
+          <h3>Samsung S25 Ultra</h3>
+          <p>Precio: $2.500.000</p>
+        </article>
+
+        <article class="tarjeta-producto">
+          <img src="./img/iphone.jpeg" alt="iPhone 16 Pro Max">
+          <h3>iPhone 16 Pro Max</h3>
+          <p>Precio: $2.700.000</p>
+        </article>
+      
+        <article class="tarjeta-producto">
+          <img src="./img/vivo.jpeg" alt="Vivo 200 Pro">
+          <h3>Vivo 200 Pro</h3>
+          <p>Precio: $1.700.000</p>
+        </article>
+
+        <article class="tarjeta-producto">
+          <img src="./img/recmagic.jpeg" alt="Red Magic 9 Pro">
+          <h3>Red Magic 9 Pro</h3>
+          <p>Precio: $870.000</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Reseñas con Grid -->
+    <section class="reseñas-home">
+      <h2>Reseñas de clientes</h2>
+      <div class="grid-reseñas">
+        <article>
+          <p>"Muy buena atención y productos de calidad."</p>
+          <h4>- Juan</h4>
+        </article>
+        <article>
+          <p>"El envío fue rápido y llegó en perfecto estado."</p>
+          <h4>- María</h4>
+        </article>
+        <article>
+          <p>"Precios accesibles y gran variedad."</p>
+          <h4>- Pedro</h4>
+        </article>
+      </div>
+    </section>
+
+    <!-- Multimedia -->
+    <section class="video-home">
+      <h2>Conocé más de nosotros</h2>
+      <iframe width="560" height="315" 
+        src="./video/PixVerse_V5_Image_Text_360P_pagina_en_donde_ve.mp4" 
+        title="YouTube video player" frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Esta página la diseñó Mauro</p>
+    <nav>
+      <ul>
+        <li>Instagram</li>
+        <li>Tiktok</li>
+        <li>X</li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
